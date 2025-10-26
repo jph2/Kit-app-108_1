@@ -1,0 +1,21 @@
+[package]
+title = "OpenPBR Base Material Creator"
+description = "Creates MaterialX OpenPBR base materials from template"
+version = "1.0.0"
+authors = ["Your Name"]
+repository = ""
+keywords = ["material", "MaterialX", "OpenPBR", "template"]
+changelog = ""
+license = "MIT"
+category = "Material"
+
+[dependencies]
+"omni.kit.commands" = {}
+"omni.kit.menu.utils" = {}
+"omni.usd" = {}
+
+[settings.app.menu]
+legacy_mode = false
+
+[[python.module]]
+name = "jph2_company.openPBRbase_material_Creator"
